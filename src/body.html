@@ -1,0 +1,32 @@
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="app">
+  <header id="stats">
+    <div class="row"><h1 id="tname">Hollin</h1><button id="gear" class="plain" aria-label="Settings">Settings</button></div>
+    <div id="snowline"><b id="snow">0</b><span id="rate">no snow yet</span></div>
+    <div id="depth"><div class="bar"><i id="fill"></i></div><span id="cm">0 cm</span></div>
+    <button id="train" class="go" hidden></button>
+  </header>
+  <section id="left" data-panel="sky">
+    <div class="block" id="skyblock"><h2>In the sky <small id="skyn"></small></h2><div id="skygrid"></div><p class="fine" id="skynote"></p></div>
+    <div class="block" id="wishblock" hidden><h2>People are asking for <small id="ribbons"></small></h2><div id="wishes"></div></div>
+  </section>
+  <main id="bench">
+    <canvas id="cut" aria-label="Folded paper. Drag to cut."></canvas>
+    <canvas id="light" hidden aria-hidden="true"></canvas>
+    <div id="score" aria-live="polite"></div>
+    <div id="hint"></div>
+    <div id="controls">
+      <div id="pips" aria-label="Snips left"></div>
+      <div id="opts"><div class="chips" id="folds" role="group" aria-label="Fold"></div><div class="chips" id="papers" role="group" aria-label="Paper"></div><div class="chips" id="tools" role="group" aria-label="Tool"></div></div>
+      <div class="acts"><button id="undo" class="plain">Undo</button><button id="unfold" class="go">Unfold</button></div>
+    </div>
+  </main>
+  <div id="townslot"></div>
+  <section id="right">
+    <nav id="tabs"><button data-t="shop">Shop</button><button data-t="sky" class="mob">Sky</button><button data-t="patterns">Patterns</button><button data-t="box">Workbox</button><button data-t="book">Book</button></nav>
+    <div id="panes"><div data-panel="shop" id="shop"></div><div data-panel="patterns" id="patterns" hidden></div><div data-panel="box" id="box" hidden></div><div data-panel="book" id="book" hidden></div></div>
+  </section>
+</div>
+<button id="drifter" hidden aria-label="Catch the drifting flake"><canvas width="140" height="140"></canvas></button>
+<div id="toasts" aria-live="polite"></div>
+<div id="veil" hidden><div id="card" role="dialog" aria-modal="true" tabindex="-1"></div></div>
