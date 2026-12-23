@@ -1,5 +1,7 @@
 # No two alike
 
+**Play it: https://ale4224.github.io/no-two-alike/**
+
 An incremental game about cutting paper snowflakes. Fold a sheet, cut shapes out of it, unfold it. The snow that falls on the town is made of the flakes you cut, and a flake that looks like an earlier one is worth very little.
 
 - Five towns to turn white, each with its own rule. The bots finish the journey in 30 to 90 minutes, and it has an ending.
